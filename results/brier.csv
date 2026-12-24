@@ -1,0 +1,4 @@
+classifier,brier
+Base rate,0.24989274616592605
+Logistic,0.25363506534499874
+Random forest,0.26195945976712554
